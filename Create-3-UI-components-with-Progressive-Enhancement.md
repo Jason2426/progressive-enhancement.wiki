@@ -10,6 +10,7 @@
 
 ## FAQ 
 
+Dit component verbergt informatie in de eerste instantie en geeft je de mogelijkheid om meer informatie te lezen door het component te openen.   De core functionality is het vinden van meer informatie over een vraag. 
 ***
 
 ## Side Menu 
