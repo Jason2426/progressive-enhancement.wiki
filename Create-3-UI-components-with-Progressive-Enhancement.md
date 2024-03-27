@@ -1,4 +1,4 @@
-## Chosen UI components 
+## Chosen UI components 🧇 
 
 * [FAQ](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement/_edit#faq)
 
@@ -8,7 +8,7 @@
 
 ***
 
-## FAQ
+## FAQ 
 
 ***
 
