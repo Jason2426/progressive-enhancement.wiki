@@ -23,6 +23,7 @@ Dit component verbergt informatie in de eerste instantie en geeft je de mogelijk
 
 ## Side Menu 
 
+### Analyseren 🌀 
 Dit component verbergt in de eerste instantie de navigatie en geeft je de mogelijkheid om door de verschillende paginas van de website te navigeren. De core functionality van dit component is dus dat je naar verschillende paginas kunt op de website.
 
 ### Ontwerpen 🌀 
@@ -38,6 +39,7 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 
 ## Upload with preview
 
+### Analyseren 🌀 
 Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploaden met een preview. De core functionality is van dit component is dus een foto of video uploaden met voorbeeld / preview. 
 
 ### Ontwerpen 🌀 
