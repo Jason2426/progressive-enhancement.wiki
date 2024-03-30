@@ -17,7 +17,34 @@ Dit component verbergt informatie in de eerste instantie en geeft je de mogelijk
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/45ae97f1-f20d-4e0f-a6cb-22814b035b16" alt="FAQ_schets" width="300" height="400">
 
 ### Bouwen 🌀 
+> Core functionality HTML
+```html 
+	<details closed>
+		<summary> Wat is frontend development?</summary>
+		Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij
+		ons, je hebt dus geen voorkennis nodig.
+	</details>
 
+	<details closed>
+		<summary>Moet ik al kunnen coderen?</summary>
+		Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, we kunnen je alles leren! Als je
+		wel al voorkennis hebt, is dat alleen maar goed, dan kunnen we je helpen je skills te verbeteren en te verdiepen
+		in de stof.
+	</details>
+
+	<details closed>
+		<summary>Wat is een Associate Degree?</summary>
+		Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5. Een Ad slaat een brug tussen het
+		mbo-4 (niveau 4) en een hbo-bachelor (niveau 6). Met een Associate degree kies je voor een praktijkgerichte
+		hbo-opleiding; je wordt opgeleid voor een beroep dat aansluit bij de praktijk. In dit geval word je opgeleid tot
+		‘frontend designer/developer' of kortweg ‘frontender’. Frontenders ontwerpen en maken interactieve,
+		toegankelijke toepassingen voor het web. Frontenders werken binnen het gebied van software development,
+		interactieontwerp en digitaal visueel ontwerp.
+		Na afronding van deze tweejarige hbo-opleiding, krijg je een wettelijk erkend hbo-diploma met de graad Associate
+		degree. Met dit Ad-diploma kun je direct aan de slag in het werkveld of doorstromen naar de bacheloropleiding
+		Communication and Multimedia Design (CMD).
+	</details>
+```
 
 ***
 
