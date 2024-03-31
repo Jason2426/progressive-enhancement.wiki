@@ -17,7 +17,7 @@ Dit component verbergt informatie in de eerste instantie en geeft je de mogelijk
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/45ae97f1-f20d-4e0f-a6cb-22814b035b16" alt="FAQ_schets" width="300" height="400">
 
 ### Bouwen 🌀 
-> Core functionality HTML
+> Core HTML
 ```html 
 	<details open>
 		<summary> Wat is frontend development?</summary>
@@ -65,7 +65,7 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 
 ### Bouwen 🌀 
 
-> Core functionality HTML
+> Core HTML
 ```html
            <a class="menu-link" href="#nav">Menu</a>
 
@@ -106,6 +106,7 @@ Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploade
 
 ```html 
 
+> Core HTML
 <form method="post">
 
 			<input type="file" id="file" name="file" accept="image/png, image/jpeg" class="custom-file-input" />
