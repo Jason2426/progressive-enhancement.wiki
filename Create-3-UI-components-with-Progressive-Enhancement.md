@@ -73,7 +73,7 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 ## Upload with preview
 
 ### Analyseren 🌀 
-Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploaden met een preview. De core functionality is van dit component is dus een foto of video uploaden met voorbeeld / preview. 
+Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploaden met een preview. De core functionality van dit component is dus een foto of video uploaden met voorbeeld / preview. 
 
 ### Ontwerpen 🌀 
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/f4f0f649-b9c5-4553-bae0-0954e589cc0c" alt="Preview_schets" width="300" height="400">
