@@ -64,6 +64,8 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/e57eb09a-a224-44ab-be56-86809e67cb6e" alt="Menu_schets" width="300" height="400">
 
 ### Bouwen 🌀 
+
+> Core functionality HTML
 ```html
            <a class="menu-link" href="#nav">Menu</a>
 
@@ -101,6 +103,18 @@ Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploade
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/f4f0f649-b9c5-4553-bae0-0954e589cc0c" alt="Preview_schets" width="300" height="400">
 
 ### Bouwen 🌀 
+
+```html 
+
+<form method="post">
+
+			<input type="file" id="file" name="file" accept="image/png, image/jpeg" class="custom-file-input" />
+			<img src="" alt="" class="preview">
+			<button type="submit" class="fdnd-button" class="upload-button">Uploaden</button>
+
+		</form>
+
+```
 
 
 
