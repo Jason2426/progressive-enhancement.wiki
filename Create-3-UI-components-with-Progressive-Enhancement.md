@@ -11,7 +11,7 @@
 ## FAQ 
 
 ### Analyseren 🌀 
-Dit component verbergt informatie in de eerste instantie en geeft je de mogelijkheid om meer informatie te lezen door het component te openen.   De core functionality is het vinden van meer informatie over een vraag.
+Dit component verbergt extra informatie in de eerste instantie en geeft je de mogelijkheid om de extra informatie te lezen door het component te openen. De core functionality is het vinden/laten zien van meer informatie over een vraag. [Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
 
 ### Ontwerpen 🌀 
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/45ae97f1-f20d-4e0f-a6cb-22814b035b16" alt="FAQ_schets" width="300" height="400">
