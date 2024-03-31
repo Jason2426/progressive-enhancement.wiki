@@ -63,9 +63,31 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/e57eb09a-a224-44ab-be56-86809e67cb6e" alt="Menu_schets" width="300" height="400">
 
-
-
 ### Bouwen 🌀 
+```html
+           <a class="menu-link" href="#nav">Menu</a>
+
+           <nav id="nav">
+		<a href="#main">
+			<svg viewBox="0 0 32 32" width="32" height="32" aria-label="Close Menu" tabindex="0">
+                          <!-- Closing icon path --> 
+			</svg>
+		</a>
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="faq.html">Veelgestelde vragen</a></li>
+			<li><a href="switch.html">Switch control</a></li>
+			<li><a href="menu.html">Mobiel menu</a></li>
+			<li><a href="rating.html">Rating</a></li>
+			<li><a href="carrousel.html">Carrousel</a></li>
+			<li><a href="pickers.html">Favorieten picker</a></li>
+			<li><a href="tabs.html">Tabbladen</a></li>
+			<li><a href="file.html">File image upload met preview</a></li>
+		</ul>
+	</nav>
+
+
+```
 
 
 ***
