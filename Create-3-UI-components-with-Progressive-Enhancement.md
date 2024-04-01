@@ -8,7 +8,7 @@
 
 ***
 
-## FAQ 
+# FAQ 
 
 ### Analyseren 🌀 
 Dit component verbergt extra informatie in de eerste instantie en geeft je de mogelijkheid om de extra informatie te lezen door het component te openen. De core functionality is het vinden/laten zien van meer informatie over een vraag. 
@@ -17,11 +17,15 @@ Dit component verbergt extra informatie in de eerste instantie en geeft je de mo
 
 * [Summary disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/summary)
 
-### Ontwerpen 🌀 
+* [Can I Use / Detail and Summary element](https://caniuse.com/?search=detail)
+
+## Ontwerpen 🌀 
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/45ae97f1-f20d-4e0f-a6cb-22814b035b16" alt="FAQ_schets" width="300" height="400">
 
-### Bouwen 🌀 
-> Core HTML
+## Bouwen 🌀 
+
+### Layer 1 : Core HTML
+
 ```html 
 	<details open>
 		<summary> Wat is frontend development?</summary>
@@ -56,22 +60,48 @@ Dit component verbergt extra informatie in de eerste instantie en geeft je de mo
 	</details>
 ```
 
+### Layer 2 : CSS enhancement
+
+* [Can I use / Class](https://caniuse.com/?search=class)
+
+* Alternatief / [Can I Use / :nth-child](https://caniuse.com/?search=%3Anth-child) 
+
+
+```css
+                details[open] 
+                {
+			width: 50%;
+			color: black;
+		}
+
+		details:nth-child(2)[open] {
+			background-color: var(--purple);
+			/* Change to desired color */
+		}
+
+		details:nth-child(3)[open] {
+			background-color: var(--green);
+			/* Change to desired color */
+		}
+```
+
 ***
 
-## Side Menu 
+# Side Menu 
 
-### Analyseren 🌀 
+## Analyseren 🌀 
 Dit component verbergt in de eerste instantie de navigatie en geeft je de mogelijkheid om door de verschillende paginas van de website te navigeren. De core functionality van dit component is dus dat je naar verschillende paginas kunt op de website.
 
 * [:target property](https://developer.mozilla.org/en-US/docs/Web/CSS/:target)
 
-### Ontwerpen 🌀 
+## Ontwerpen 🌀 
 
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/e57eb09a-a224-44ab-be56-86809e67cb6e" alt="Menu_schets" width="300" height="400">
 
-### Bouwen 🌀 
+## Bouwen 🌀 
 
-> Core HTML
+### Layer 1 : Core HTML
+Onderstaande HTML getest in verschillende browsers met browserstack en ze werken. 
 ```html
            <a class="menu-link" href="#nav">Menu</a>
 
@@ -93,11 +123,33 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 			<li><a href="file.html">File image upload met preview</a></li>
 		</ul>
 	</nav>
-
-
 ```
+### Layer 2 : CSS enhancement 
 
+* [:hover](https://caniuse.com/?search=%3Ahover)
 
+* [:target](https://caniuse.com/?search=%3Atarget)
+
+* [:visited](https://caniuse.com/?search=%3Avisited)
+
+* [!important](https://caniuse.com/?search=!important)
+
+* [Transition](https://caniuse.com/?search=transition)
+
+```css
+                #nav:target {
+			display: block !important;
+			transition: ease-in .5s;
+		}
+
+		main:target {
+			display: block;
+
+			#nav {
+				display: none;
+			}
+		}     
+```
 ***
 
 ## Upload with preview
@@ -111,10 +163,11 @@ Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploade
 <img src="https://github.com/Jason2426/progressive-enhancement/assets/143999883/f4f0f649-b9c5-4553-bae0-0954e589cc0c" alt="Preview_schets" width="300" height="400">
 
 ### Bouwen 🌀 
-> Core HTML
+
+### Layer 1 : Core HTML
 ```html 
 
-<form method="post">
+                <form method="post">
 
 			<input type="file" id="file" name="file" accept="image/png, image/jpeg" class="custom-file-input" />
 			<img src="" alt="" class="preview">
@@ -123,6 +176,8 @@ Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploade
 		</form>
 
 ```
+
+### Layer 2 : CSS enhancement
 
 
 
