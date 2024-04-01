@@ -179,5 +179,16 @@ Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploade
 
 ### Layer 2 : CSS enhancement
 
+[Can I Use / ::file-selector-button](https://caniuse.com/?search=%3A%3Afile-selector-button)
+
+```css 
+
+                input[type="file"]::file-selector-button {
+			border: none;
+			background-color: inherit;
+		}
+
+```
+
 
 
