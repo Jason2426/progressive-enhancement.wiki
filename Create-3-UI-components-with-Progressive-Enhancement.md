@@ -26,8 +26,10 @@ Dit component verbergt extra informatie in de eerste instantie en geeft je de mo
 
 ### Layer 1 : Core HTML
 
+Onderstaande HTML is getest in verschillende browsers met browserstack en werkt. 
+
 ```html 
-	<details open>
+	<details open class="">
 		<summary> Wat is frontend development?</summary>
 		<p>
 			Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij
@@ -35,7 +37,7 @@ Dit component verbergt extra informatie in de eerste instantie en geeft je de mo
 		</p>
 	</details>
 
-	<details closed>
+	<details closed class="">
 		<summary>Moet ik al kunnen coderen?</summary>
 		<p>
 			Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, we kunnen je alles leren! Als je
@@ -44,7 +46,7 @@ Dit component verbergt extra informatie in de eerste instantie en geeft je de mo
 		</p>
 	</details>
 
-	<details closed>
+	<details closed class="">
 		<summary>Wat is een Associate Degree?</summary>
 		<p>
 		Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5. Een Ad slaat een brug tussen het
@@ -62,26 +64,24 @@ Dit component verbergt extra informatie in de eerste instantie en geeft je de mo
 
 ### Layer 2 : CSS enhancement
 
+Het gebruik van classes en het nth-child selector zijn beide goede manier om bepaalde elementen te selecteren maar classes worden in meer browsers gesupport als de nth-child selector.
+
 * [Can I use / Class](https://caniuse.com/?search=class)
 
 * Alternatief / [Can I Use / :nth-child](https://caniuse.com/?search=%3Anth-child) 
 
 
 ```css
-                details[open] 
-                {
-			width: 50%;
-			color: black;
-		}
-
-		details:nth-child(2)[open] {
+                .first[open] {
 			background-color: var(--purple);
-			/* Change to desired color */
 		}
 
-		details:nth-child(3)[open] {
+		.second[open] {
 			background-color: var(--green);
-			/* Change to desired color */
+		}
+
+		.third[open] {
+			background-color: var(--yellow);
 		}
 ```
 
@@ -101,7 +101,6 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 ## Bouwen 🌀 
 
 ### Layer 1 : Core HTML
-Onderstaande HTML getest in verschillende browsers met browserstack en ze werken. 
 ```html
            <a class="menu-link" href="#nav">Menu</a>
 
