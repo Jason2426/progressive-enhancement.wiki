@@ -62,7 +62,7 @@ Onderstaande HTML is getest in verschillende browsers met browserstack en werkt.
 	</details>
 ```
 
-### Layer 2 : CSS enhancement
+### Layer 2 : CSS enhancements
 
 Het gebruik van classes en het nth-child selector zijn beide goede manier om bepaalde elementen te selecteren maar classes worden in meer browsers gesupport als de nth-child selector.
 
@@ -123,7 +123,7 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 		</ul>
 	</nav>
 ```
-### Layer 2 : CSS enhancement 
+### Layer 2 : CSS enhancements
 
 * [:hover](https://caniuse.com/?search=%3Ahover)
 
@@ -193,7 +193,7 @@ Dit component geeft de gebruiker de mogelijkheid om een foto of video te uploade
 
 ```
 
-### Layer 2 : CSS enhancement
+### Layer 2 : CSS enhancements
 
 [Can I Use / ::file-selector-button](https://caniuse.com/?search=%3A%3Afile-selector-button)
 
