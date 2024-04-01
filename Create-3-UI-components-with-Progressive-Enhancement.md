@@ -156,12 +156,13 @@ Werken allemaal voor 95% van alle browsers
 
 ### Layer 3 More enhancements
 
-[Can I Use / :focus](https://caniuse.com/?search=%3Afocus)
+[Can I Use / :focus](https://caniuse.com/?search=%3Afocus) ✅ 
 > Voor keyboard only users 
 
-```css 
+[Can I Use / CSS nesting](https://caniuse.com/?search=nesting) 🚫 84% 
 
-svg:focus {
+```css 
+                svg:focus {
 			border: solid .5px black;
 		}
 ```
