@@ -135,6 +135,10 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 
 * [Transition](https://caniuse.com/?search=transition)
 
+* [Display: None](https://caniuse.com/?search=display%3A%20none)
+
+Werken allemaal voor 95% van alle browsers
+
 ```css
                 #nav:target {
 			display: block !important;
@@ -148,6 +152,18 @@ Dit component verbergt in de eerste instantie de navigatie en geeft je de mogeli
 				display: none;
 			}
 		}     
+```
+
+### Layer 3 More enhancements
+
+[Can I Use / :focus](https://caniuse.com/?search=%3Afocus)
+> Voor keyboard only users 
+
+```css 
+
+svg:focus {
+			border: solid .5px black;
+		}
 ```
 ***
 
